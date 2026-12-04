@@ -5,7 +5,7 @@ webcam-based air-writing. It combines MediaPipe hand tracking, a Pillow drawing
 canvas, CPU-only offline OCR, optional Alibaba DashScope feedback, and a private
 MySQL-backed learning dashboard.
 
-> **Project status: Ongoing.** This is an active prototype; character
+> **Project status: Ongoing and finding collaborator** This is an active prototype; character
 > recognition quality and dashboard startup
 > reliability are known limitations. See [Limitations](#limitations) before
 > evaluating or deploying the application.
